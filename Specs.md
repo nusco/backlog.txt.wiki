@@ -4,23 +4,25 @@ The _backlog.txt_ format is designed to be easy for humans and tools alike.
 
 ##General Structure
 
-The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into *Features*. Each Feature is composed of *[User Stories](https://www.mountaingoatsoftware.com/agile/user-stories)*.
+The general structure of a document is the following:
 
-A Feature is a container of stories. You can see Features in different ways, depending on the way you organize your backlog. For us, Features are real features that we ship to the user. For you, it might be an "[epic](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes)", a "theme", a release version, or whatever you use conceptually to aggregate User Stories.
+The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into chunks of meaningful functionality called *Features*. Each Feature is composed of actionable items called *[User Stories](https://www.mountaingoatsoftware.com/agile/user-stories)*.
 
-A User Story can be one of three different types:
+You can see Features and User Stories in different ways, depending on the way you organize your own Backlog. For example, a "Feature" is typically a real feature that you can ship to the user. Alternately, it might be an "[epic](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes)", a "theme", a release version, a milestone, or whatever you use conceptually to aggregate User Stories. Likewise, a User Story could be a task, a bug, or any other actionable, deliverable item.
+
+Each User Story can have one or more key-value properties. It also has one of three colors. The canonical meanings of colors are:
 
 * _Red_ Stories are *Mandatory*. To deliver a minimal Feature, you must complete all its mandatory Stories.
 * _Yellow_ Stories are *Linear*. The more of these you implement, the more value the Feature has.
 * _Blue_ Stories are *Exciters*. They don't add huge value, but they make a Feature more compelling.
 
-Features are prioritized. (At least, the ones near the top of the backlog are).
+Features are stricly prioritized. (Usually, priority matters only to the features near the top of the backlog).
 
 User Stories have arbitrary *properties* that describe things such as estimates, who is working on it, etc.
 
-You can put *comments* (that is, free text) anywhere, including under Features and User Stories.
+You can put *comments* (that is, free text) anywhere, in particular under Features and User Stories.
 
-##Format
+##Format Rules
 
 The backlog is human-readable, but the tools rely on a specific format to understand it. Here is an example:
 
@@ -52,9 +54,9 @@ Here is a valid _backlog.txt_:
     xxx A crucial User Story
     xx  Another Story. You probably got the idea by now.
 
-Here are the formatting rules:
+A Backlog has the following formatting rules:
 
-1. The backlog is in a text file called `backlog.txt`, or alternately `backlog.md`.
+1. The Backlog is in a text file called `backlog.txt`, or alternately `backlog.md`.
 2. The format is a dialect of Markdown, so everything that works in Markdown works in a `backlog.txt` file.
 3. The first line, minus any leading `#`, is the name of the backlog.
 4. Features start with one or more `#`. Trailing whitespace is ignored.
@@ -64,7 +66,7 @@ Here are the formatting rules:
 
 ##Playing Nice with Markdown
 
-A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown on GitHub), we suggest you follow these optional rules:
+A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown formatter on GitHub), we suggest these optional rules:
 
 * Close the name of a User Stories with two spaces. This forces a carriage return.
 * Indent User Story comments with four spaces, and surround them with blank lines. This makes them stand out as "codeblocks".
