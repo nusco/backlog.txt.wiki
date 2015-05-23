@@ -2,72 +2,105 @@
 
 The _backlog.txt_ format is designed to be easy for humans and tools alike.
 
-##General Structure
+##Document
 
-The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into chunks of meaningful functionality called *Features*. Each Feature is composed of actionable items called *[User Stories](https://www.mountaingoatsoftware.com/agile/user-stories)*.
+The backlog is in a text file called `backlog.txt`, or alternately `backlog.md`. The _backlog.txt_ format is a dialect of Markdown, so everything that works in Markdown works in a `backlog.txt` file.
 
-You can see Features and User Stories in different ways, depending on the way you organize your own Backlog. For example, a "Feature" is typically a real feature that you can ship to the user. Alternately, it might be an "[epic](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes)", a "theme", a release version, a milestone, or whatever you use conceptually to aggregate User Stories. Likewise, a User Story could be a task, a bug, or any other actionable, deliverable item.
+Each line in the backlog can be one of five entities:
+1. the Backlog;
+2. a Feature;
+3. a User Story;
+4. a Property;
+5. a Comment.
 
-Each User Story can have one or more key-value properties. It also has one of three colors. The canonical meanings of colors are:
+The Backlog contains prioritized Features. Features are made of User Stories. User Stories have properties.
+
+Note that you can see these entities in different ways, depending on the way you organize your own Backlog. For example, a "Feature" is typically a real feature that you can ship to the user, but it might also be an "[epic](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes)", a "theme", a release version, a milestone, or whatever you use to aggregate Stories. Likewise, a "User Story" could be a task, a bug, or any other actionable item.
+
+##Backlog
+
+The first line, minus any leading whitespace and any leading `#` character, is the Backlog (usually named with the name of the project):
+
+    #The Name of the Project
+
+## Features
+
+Any line that starts with one or more `#` (except for the first line in the document, and ignoring leading whitespace) is a Feature.
+
+    ##Top Priority Feature
+       ...
+    
+    ##Another Feature
+        ...
+    
+    ##Yet Another Feature
+        ...
+
+Features are strictly prioritized. (Usually, priorities are only meaningful near the top of the backlog).
+
+A Feature is followed by its User Stories.
+
+#User Stories
+
+Any line that begins with one to three `x` (except the first line in the document, and ignoring leading whitespace) is a User Story. A User Story coming after a Feature belongs to the Feature.
+
+    xx A User Story that doesn't belong to any Feature
+
+    #Feature 1
+       x A User Story of Feature 1
+       xx Another User Story of Feature 1
+
+The number of leading `x` in a User Story is interpreted by tools as one of three colors: Red, Yellow or Blue. The canonical suggested meanings of colors are:
 
 * _Red_ Stories are *Mandatory*. To deliver a minimal Feature, you must complete all its mandatory Stories.
 * _Yellow_ Stories are *Linear*. The more of these you implement, the more value the Feature has.
 * _Blue_ Stories are *Exciters*. They don't add huge value, but they make a Feature more compelling.
 
-Features are stricly prioritized. (Usually, priority matters only to the features near the top of the backlog).
+#Properties
 
-User Stories have arbitrary *properties* that describe things such as estimates, who is working on it, etc.
+Any line that follows a User Story and begins with `>` (ignoring leading whitespace) is a Property of the User Story. Properties are either single values, or key-value pairs separated by a `:`.
 
-You can put *comments* (that is, free text) anywhere, in particular under Features and User Stories.
+    ##Feature 1
+       x A User Story of Feature 1
+           >high risk
+           >estimate: 12
+       xx Another User Story of Feature 1
+           >estimate: 42
 
-##Format Rules
+##Comments
 
-The backlog is human-readable, but the tools rely on a specific format to understand it. Here is an example:
+Any line that is neither a Backlog Name, Feature, User Story, or Property, is a Comment. A Comment belongs to the entity it follows. Comments are usually indented by 4 spaces respect to their entity, but this is not mandatory.
 
-Here is a valid _backlog.txt_:
+    #Backlog Name
 
-    #Project Name
-    This is a comment that describes the project.
+        A comment for the whole Backlog.
+    
+    ##Feature 1
+    
+        A comment for Feature 1.
+        A second comment for Feature 1.
 
-    ##The Name of the Next Top-priority Feature
-    This is a comment to the Feature. Any line that is not a
-    Feature, a Story or a Property is a comment.
+       x A User Story 1
+           A comment for User Story 1
+           >high risk
+               A comment of the "high risk" Property
+           >estimate: 12
 
-    xxx This is a Mandatory User Story
-        > estimate: 42
-        > risk: high
+##The Rules Distilled
 
-    xx  This is a Linear User Story
-    > estimate: 10
-    > some other property that is useful for you: true
-
-    xxx Another Mandatory Story
-
-        This is a comment to the previous Story.
-
-    x   Another Linear Story
-
-    ##The Name of a Slightly Less Important Feature
-
-    xxx A crucial User Story
-    xx  Another Story. You probably got the idea by now.
-
-A Backlog has the following formatting rules:
-
-1. The Backlog is in a text file called `backlog.txt`, or alternately `backlog.md`.
-2. The format is a dialect of Markdown, so everything that works in Markdown works in a `backlog.txt` file.
-3. The first line, minus any leading `#`, is the name of the backlog.
-4. Features start with one or more `#`. Trailing whitespace is ignored.
-5. User Stories follow their Feature. They start with one to three `x`. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory". Trailing whitespace is ignored.
-6. A User Story is followed by optional arbitrary properties. Properties start with `>`, and they are in the format `> name: value`. Trailing whitespace is ignored.
-7. Everything else is a comment.
+1. Trailing whitespace is ignored everywhere.
+2. The first line is the Backlog.
+3. The Backlog can be followed by its Features. They start with `#`.
+4. A Feature can be followed by its User Stories. They start with `x` ("Blue/Exciter"), `xx` ("Yellow/Linear") or `xxx` ("Red/Mandatory").
+5. A User Story can be followed by its Properties. Properties start with `>`, and they are either single string values, or key-value pairs in the format `name: value`.
+6. Everything else is a comment.
 
 ##Playing Nice with Markdown
 
-A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown formatter on GitHub), we suggest these optional rules:
+To make _backlog.txt_ look good in a Markdown viewer (like the Markdown formatter on GitHub), we suggest these optional rules:
 
 * Close the name of a User Stories with two spaces. This forces a carriage return.
-* Indent User Story comments with four spaces, and surround them with blank lines. This makes them stand out as "codeblocks".
+* Indent Comments with at least four spaces, and put blank lines above and below them. This makes them stand out as "codeblocks".
 * Leave an empty line before User Story properties. This makes them stand out as "blockquotes".
 
 The rules above make no difference for tools, but they help readability for humans.
