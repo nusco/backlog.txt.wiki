@@ -34,12 +34,10 @@ Here is a valid _backlog.txt_:
     Feature, a Story or a Property is a comment.
 
     xxx This is a Mandatory User Story
-
         > estimate: 42
         > risk: high
 
     xx  This is a Linear User Story
-    
     > estimate: 10
     > some other property that is useful for you: true
 
@@ -68,9 +66,9 @@ Here are the formatting rules:
 
 A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown on GitHub), we suggest you follow these optional rules:
 
-* Finish User Stories with two spaces. This forces a carriage return.
-* Indent User Story comments with four spaces, and leave empty lines before and after them. This makes them stand out.
-* Leave an empty line before User Story properties. This makes them format as lists.
+* Close the name of a User Stories with two spaces. This forces a carriage return.
+* Indent User Story comments with four spaces, and surround them with blank lines. This makes them stand out as "codeblocks".
+* Leave an empty line before User Story properties. This makes them stand out as "blockquotes".
 
 The rules above make no difference for tools, but they help readability for humans.
 
