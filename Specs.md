@@ -32,25 +32,40 @@ The backlog is human-readable, but the tools rely on a specific format to unders
 6. A User Story is followed by optional arbitrary properties. Properties start with `*`, and they are in the format `* name: value`.
 7. Everything else is a comment.
 
+##Playing Nice with Markdown
+
+A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown on GitHub), we suggest you follow these optional rules:
+
+* Finish User Stories with two spaces. This forces a carriage return.
+* Indent User Story comments with four spaces, and leave an empty line before and after them. This makes them stand out.
+* Leave an empty line before User Story properties. This makes them format as lists.
+
+The rules above make no difference for tools, but they help readability for humans.
+
 ## Example
 
 Here is a valid _backlog.txt_:
 
     #Project Name
-    this is a comment that describes the project
+    This is a comment that describes the project.
 
     ##The Name of the Next Top-priority Feature
     This is a comment to the Feature. Any line that is not a
     Feature, a Story or a Property is a comment.
 
     xxx This is a Mandatory User Story
+
         * estimate: 42
         * risk: high
+
     xx  This is a Linear User Story
         * estimate: 10
         * some other property that is useful for you: true
+
     xxx Another Mandatory Story
+
         This is a comment to the previous Story.
+
     x   Another Linear Story
 
     ##The Name of a Slightly Less Important Feature
