@@ -12,7 +12,7 @@ Each line in the backlog can be one of five entities:
 2. a Feature;
 3. a User Story;
 4. a Property;
-5. part of a Comment.
+5. a Comment (or part of a Comment).
 
 The Backlog contains prioritized User Stories and Features. Features are made of User Stories. User Stories have Properties.
 
@@ -20,11 +20,11 @@ Note that you can see these entities in different ways, depending on the way you
 
 ##Backlog
 
-The first line, minus any leading whitespace and any leading `#` character, is the Backlog (usually named with the name of the project):
+The first line, minus any leading whitespace and `#` characters, is the Backlog (usually named with the name of the project):
 
     #The Name of the Project
 
-There is only one Backlog in the project.
+There is only one Backlog in the document.
 
 ##Features
 
