@@ -4,7 +4,7 @@ The _backlog.txt_ format is designed to be easy for humans and tools alike.
 
 ##General Structure
 
-The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into *Features*. Each Feature is composed of *[User Stories]((https://www.mountaingoatsoftware.com/agile/user-stories)*.
+The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into Features. Each Feature is composed of [User Stories]((https://www.mountaingoatsoftware.com/agile/user-stories).
 
 A Feature is a container of stories. You can see Features in different ways, depending on the way you organize your backlog. For us, Features are real features that we ship to the user. For you, it might be an ["epic"](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes), a "theme", a release version, or whatever you use conceptually to aggregate User Stories.
 
