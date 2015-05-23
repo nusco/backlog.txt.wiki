@@ -6,7 +6,7 @@ The _backlog.txt_ format is designed to be easy for humans and tools alike.
 
 The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into *Features*. Each Feature is composed of *[User Stories](https://www.mountaingoatsoftware.com/agile/user-stories)*.
 
-A Feature is a container of stories. You can see Features in different ways, depending on the way you organize your backlog. For us, Features are real features that we ship to the user. For you, it might be an ["epic"](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes), a "theme", a release version, or whatever you use conceptually to aggregate User Stories.
+A Feature is a container of stories. You can see Features in different ways, depending on the way you organize your backlog. For us, Features are real features that we ship to the user. For you, it might be an "[epic]"(http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes), a "theme", a release version, or whatever you use conceptually to aggregate User Stories.
 
 A User Story can be one of three different categories:
 
@@ -40,7 +40,8 @@ Here is a valid _backlog.txt_:
     this is a comment that describes the project
 
     ##The Name of the Next Top-priority Feature
-    This is a comment to the Feature. Any line that is not a Feature, a Story or a Property is a comment.
+    This is a comment to the Feature. Any line that is not a
+    Feature, a Story or a Property is a comment.
 
     xxx This is a Mandatory User Story
             estimate: 42
@@ -49,6 +50,7 @@ Here is a valid _backlog.txt_:
             estimate: 10
             some other property that is useful for you: true
     xxx Another Mandatory Story
+        This is a comment to the previous Story.
     x   Another Linear Story
 
     ##The Name of a Slightly Less Important Feature
