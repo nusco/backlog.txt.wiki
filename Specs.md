@@ -14,7 +14,7 @@ Each line in the backlog can be one of five entities:
 4. a Property;
 5. a Comment.
 
-The Backlog contains prioritized Features. Features are made of User Stories. User Stories have properties.
+The Backlog contains prioritized User Stories and Features. Features are made of User Stories. User Stories have Properties.
 
 Note that you can see these entities in different ways, depending on the way you organize your own Backlog. For example, a "Feature" is typically a real feature that you can ship to the user, but it might also be an "[epic](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes)", a "theme", a release version, a milestone, or whatever you use to aggregate Stories. Likewise, a "User Story" could be a task, a bug, or any other actionable item.
 
