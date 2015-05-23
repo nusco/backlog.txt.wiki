@@ -35,12 +35,13 @@ Here is a valid _backlog.txt_:
 
     xxx This is a Mandatory User Story
 
-        * estimate: 42
-        * risk: high
+        > estimate: 42
+        > risk: high
 
     xx  This is a Linear User Story
-        * estimate: 10
-        * some other property that is useful for you: true
+    
+    > estimate: 10
+    > some other property that is useful for you: true
 
     xxx Another Mandatory Story
 
@@ -60,7 +61,7 @@ Here are the formatting rules:
 3. The first line, minus any leading `#`, is the name of the backlog.
 4. Features start with one or more `#`. Trailing whitespace is ignored.
 5. User Stories follow their Feature. They start with one to three `x`. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory". Trailing whitespace is ignored.
-6. A User Story is followed by optional arbitrary properties. Properties start with `*`, and they are in the format `* name: value`. Trailing whitespace is ignored.
+6. A User Story is followed by optional arbitrary properties. Properties start with `>`, and they are in the format `> name: value`. Trailing whitespace is ignored.
 7. Everything else is a comment.
 
 ##Playing Nice with Markdown
@@ -68,7 +69,7 @@ Here are the formatting rules:
 A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown on GitHub), we suggest you follow these optional rules:
 
 * Finish User Stories with two spaces. This forces a carriage return.
-* Indent User Story comments with four spaces, and leave an empty line before and after them. This makes them stand out.
+* Indent User Story comments with four spaces, and leave empty lines before and after them. This makes them stand out.
 * Leave an empty line before User Story properties. This makes them format as lists.
 
 The rules above make no difference for tools, but they help readability for humans.
