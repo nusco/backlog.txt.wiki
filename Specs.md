@@ -12,11 +12,11 @@ Each line in the backlog can be one of five entities:
 2. a Feature;
 3. a User Story;
 4. a Property;
-5. a Comment.
+5. part of a Comment.
 
 The Backlog contains prioritized User Stories and Features. Features are made of User Stories. User Stories have Properties.
 
-Note that you can see these entities in different ways, depending on the way you organize your own Backlog. For example, a "Feature" is typically a real feature that you can ship to the user, but it might also be an "[epic](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes)", a "theme", a release version, a milestone, or whatever you use to aggregate Stories. Likewise, a "User Story" could be a task, a bug, or any other actionable item.
+Note that you can see these entities in different ways, depending on the way you organize your own Backlog. For example, a "Feature" is typically a real feature that you can ship to the user, but it might also be an "epic", a "theme", a release version, a milestone, or whatever you use to aggregate Stories. Likewise, a "User Story" could be a task, a bug, or any other actionable item.
 
 ##Backlog
 
@@ -24,9 +24,11 @@ The first line, minus any leading whitespace and any leading `#` character, is t
 
     #The Name of the Project
 
+There is only one Backlog in the project.
+
 ##Features
 
-Any line that starts with one or more `#` (except for the first line in the document, and ignoring leading whitespace) is a Feature.
+Any line that follows the Backlog and starts with one or more `#` (ignoring leading whitespace) is a Feature.
 
     ##Top Priority Feature
        ...
@@ -49,7 +51,7 @@ Any line that begins with one to three `x` (except the first line in the documen
 
     #Feature 1
        x A User Story of Feature 1
-       xx Another User Story of Feature 1
+       xxx Another User Story of Feature 1
 
 The number of leading `x` in a User Story is interpreted by tools as one of three colors: Red, Yellow or Blue. The canonical suggested meanings of colors are:
 
@@ -70,7 +72,7 @@ Any line that follows a User Story and begins with `>` (ignoring leading whitesp
 
 ##Comments
 
-Any line that is neither a Backlog Name, Feature, User Story, or Property, is a Comment. A Comment belongs to the entity it follows. Comments are usually indented by 4 spaces respect to their entity, but this is not mandatory.
+Lines that are neither a Backlog, Feature, User Story, or Property, are Comments. A Comment belongs to the entity it follows. Comments are the only entities that can be composed of multiple lines.
 
     #Backlog Name
 
@@ -79,30 +81,35 @@ Any line that is neither a Backlog Name, Feature, User Story, or Property, is a 
     ##Feature 1
     
         A comment for Feature 1.
-        A second comment for Feature 1.
+        A second line of the same comment.
 
        x A User Story 1
            A comment for User Story 1
            >high risk
-               A comment of the "high risk" Property
+
+               A comment for the "high risk" Property
+
            >estimate: 12
 
-##The Rules Distilled
+Comments are usually indented by 4 spaces under their entity, but this is not mandatory.
 
-1. Trailing whitespace is ignored everywhere.
-2. The first line is the Backlog.
-3. The Backlog can be followed by its Features. They start with `#`.
-4. A Feature can be followed by its User Stories. They start with `x` ("Blue/Exciter"), `xx` ("Yellow/Linear") or `xxx` ("Red/Mandatory").
-5. A User Story can be followed by its Properties. Properties start with `>`, and they are either single string values, or key-value pairs in the format `name: value`.
-6. Everything else is a comment.
+A blank line inside a Comment is part of the Comment. All other blank lines in the document are ignored, including blank lines that lead or trail comments.
+
+##The Rules in Brief
+
+1. The first line is the Backlog.
+2. The Backlog can be followed by its Features. They start with `#`.
+3. A Feature can be followed by its User Stories. They start with `x` ("Blue/Exciter"), `xx` ("Yellow/Linear") or `xxx` ("Red/Mandatory").
+4. A User Story can be followed by its Properties. Properties start with `>`, and they are either single string values, or key-value pairs in the format `name: value`.
+5. Everything else is a Comment.
 
 ##Playing Nice with Markdown
 
-To make _backlog.txt_ look good in a Markdown viewer (like the Markdown formatter on GitHub), we suggest these optional rules:
+To make _backlog.txt_ look good in a Markdown viewer (like the Markdown formatter on GitHub), we suggest three optional rules:
 
-* Close the name of a User Stories with two spaces. This forces a carriage return.
-* Indent Comments with at least four spaces, and put blank lines above and below them. This makes them stand out as "codeblocks".
-* Leave an empty line before User Story properties. This makes them stand out as "blockquotes".
+1. Trail User Stories with two spaces. This forces a carriage return.
+2. Indent Comments with at least four spaces, and put blank lines above and below them. This makes them stand out as "codeblocks".
+3. Leave an empty line before a list of Properties. This makes the Properties stand out as "blockquotes".
 
 The rules above make no difference for tools, but they help readability for humans.
 
