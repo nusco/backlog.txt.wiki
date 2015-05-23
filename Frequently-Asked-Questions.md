@@ -10,7 +10,7 @@ It's the [central document of our software projects](https://www.mountaingoatsof
 
 We have plenty of experience working with big tools such as Jira and Rally, and we always found them constraining. They force you to work like _they_ think you should work. But the way you work is supposed to change over time - that's what "Agile" means.
 
-Big tools add friction. If you want to add a custom field to a User Story, you need to fight the tool. If you want to estimate in T-shirt sizes instead of "man/days", you need to fight the tool. If you want to assign stories to teams instead of individual developers... You got the idea. In the end, people often pretend that they're "following the rules" and using the tools, while they're actually doing most of their real backlog work with personal tools such as Excel.
+Big tools add friction. If you want to add a custom field to a User Story, you need to fight the tool. If you want to estimate in T-shirt sizes instead of "man/days", you need to fight the tool. If you want to assign stories to teams instead of individual developers... You got the idea. In the end, people often pretend that they're "following the rules" and using the big tool, while they're actually doing most of their real backlog work with personal tools such as Excel.
 
 Making software is hard enough as it is, and we like to make our lives simple. If you need a big tool for the side tasks of backlog management, such as bug tracking, then use it - but we think that the core activity of grooming the backlog should be as straightforward as possible. A text editor should be all you need, and it should be trivial to export the data from the editor to a spreadsheet for graphs, calculations and the like.
 
