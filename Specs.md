@@ -4,8 +4,6 @@ The _backlog.txt_ format is designed to be easy for humans and tools alike.
 
 ##General Structure
 
-The general structure of a document is the following:
-
 The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into chunks of meaningful functionality called *Features*. Each Feature is composed of actionable items called *[User Stories](https://www.mountaingoatsoftware.com/agile/user-stories)*.
 
 You can see Features and User Stories in different ways, depending on the way you organize your own Backlog. For example, a "Feature" is typically a real feature that you can ship to the user. Alternately, it might be an "[epic](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes)", a "theme", a release version, a milestone, or whatever you use conceptually to aggregate User Stories. Likewise, a User Story could be a task, a bug, or any other actionable, deliverable item.
