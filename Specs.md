@@ -49,17 +49,18 @@ Here is a valid _backlog.txt_:
     x   Another Linear Story
 
     ##The Name of a Slightly Less Important Feature
+
     xxx A crucial User Story
-    xx  Well, you probably got the idea by now
+    xx  Another Story. You probably got the idea by now.
 
 Here are the formatting rules:
 
-1. The backlog is in a text file called _backlog.txt_, or alternately _backlog.md_.
-2. The _backlog.txt_ format is a dialect of Markdown, so everything that works in Markdown works in a _backlog.txt_ file.
-3. The first line (minus any leading `#`) is the name of the project.
-4. Features start with one or more `#`.
-5. User Stories follow their Feature. They start with one to three `x`. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory".
-6. A User Story is followed by optional arbitrary properties. Properties start with `*`, and they are in the format `* name: value`.
+1. The backlog is in a text file called `backlog.txt`, or alternately `backlog.md`.
+2. The format is a dialect of Markdown, so everything that works in Markdown works in a `backlog.txt` file.
+3. The first line, minus any leading `#`, is the name of the backlog.
+4. Features start with one or more `#`. Trailing whitespace is ignored.
+5. User Stories follow their Feature. They start with one to three `x`. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory". Trailing whitespace is ignored.
+6. A User Story is followed by optional arbitrary properties. Properties start with `*`, and they are in the format `* name: value`. Trailing whitespace is ignored.
 7. Everything else is a comment.
 
 ##Playing Nice with Markdown
