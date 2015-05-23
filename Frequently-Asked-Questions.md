@@ -1,9 +1,11 @@
-#_backlog.txt_ Frequently Asked Questions
+#_backlog.txt_ FAQ
 
 **Q: Why not use a modern Project Management tool such as Jira?**
 
 We have plenty of experience working with big tools such as Jira and Rally, and we constantly find them constraining. They force you to work like they think you should work. But the way you work is supposed to change over time - that's what "Agile" was supposed to mean. If you decide to add a custom field to a User Story, you need to fight the tool. If you decide that you want to estimate in T-shirt sizes instead of "man/days", you need to fight the tool. We don't want to spend time fighting our tools.
+
 Big tools also add friction, so maintaining a backlog becomes a bureaucratic nightmare of procedures. In the end, people often end up pretending to use the tools and "follow the rules", but doing most of their real backlog work with personal tools such as Excel.
+
 Making software is hard enough as it is, and we like to make our lives simple. If you need a big tool for all the side tasks of backlog management, such as bug tracking, then use it - but we think that the core activity of grooming the backlog should be as straightforward as possible. A text editor should be all you need.
 
 **Q: Then why not just use Excel?**
