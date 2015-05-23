@@ -7,6 +7,7 @@ The _backlog.txt_ format is designed to be easy for humans and tools alike.
 The backlog is in a text file called `backlog.txt`, or alternately `backlog.md`. The _backlog.txt_ format is a dialect of Markdown, so everything that works in Markdown works in a `backlog.txt` file.
 
 Each line in the backlog can be one of five entities:
+
 1. the Backlog;
 2. a Feature;
 3. a User Story;
