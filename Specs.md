@@ -1,4 +1,4 @@
-#_backlog.txt_ Specs
+#_backlog.txt_ Format Specs
 
 The _backlog.txt_ format is designed to be easy for humans and tools alike.
 
@@ -23,7 +23,7 @@ The first line, minus any leading whitespace and any leading `#` character, is t
 
     #The Name of the Project
 
-## Features
+##Features
 
 Any line that starts with one or more `#` (except for the first line in the document, and ignoring leading whitespace) is a Feature.
 
@@ -40,7 +40,7 @@ Features are strictly prioritized. (Usually, priorities are only meaningful near
 
 A Feature is followed by its User Stories.
 
-#User Stories
+##User Stories
 
 Any line that begins with one to three `x` (except the first line in the document, and ignoring leading whitespace) is a User Story. A User Story coming after a Feature belongs to the Feature.
 
@@ -56,7 +56,7 @@ The number of leading `x` in a User Story is interpreted by tools as one of thre
 * _Yellow_ Stories are *Linear*. The more of these you implement, the more value the Feature has.
 * _Blue_ Stories are *Exciters*. They don't add huge value, but they make a Feature more compelling.
 
-#Properties
+##Properties
 
 Any line that follows a User Story and begins with `>` (ignoring leading whitespace) is a Property of the User Story. Properties are either single values, or key-value pairs separated by a `:`.
 
@@ -105,6 +105,6 @@ To make _backlog.txt_ look good in a Markdown viewer (like the Markdown formatte
 
 The rules above make no difference for tools, but they help readability for humans.
 
-## Example
+##Example
 
 As a concrete example, look at an early version of our own backlog for this project, [formatted in Markdown](https://github.com/nusco/backlog.txt/blob/104b8b03a56dc593b953ba15285c817798f8eac8/backlog.md) or as the original [raw text](https://raw.githubusercontent.com/nusco/backlog.txt/104b8b03a56dc593b953ba15285c817798f8eac8/backlog.md).
