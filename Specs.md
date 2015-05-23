@@ -57,4 +57,4 @@ Here is a valid _backlog.txt_:
     xxx A crucial User Story
     xx  Well, you probably got the idea by now
 
-As another, live example, [here](https://github.com/nusco/backlog.txt/blob/master/README.md) is the backlog of the _backlog.txt_ project.
+As another, live example, [here](https://github.com/nusco/backlog.txt/blob/master/backlog.md) is the backlog of the _backlog.txt_ project.
