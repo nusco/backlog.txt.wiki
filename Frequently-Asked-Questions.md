@@ -1,6 +1,7 @@
 #_backlog.txt_ FAQ
 
-Warning: strong opinions ahead. This FAQ has the flavour of a Backlog Manifesto. If you vehemently disagree, then we'd like to hear your experience. Our opinions welcome challenging.
+Warning: strong opinions ahead. This FAQ has the flavour of a Backlog Manifesto. If you disagree, then we'd like to hear about your experience. We welcome challenging.
+
 
 **Q: What's a backlog?**
 
@@ -9,35 +10,41 @@ It's the [central document of our software projects](https://www.mountaingoatsof
 
 **Q: Why not use a modern Project Management tool such as Jira?**
 
-We have plenty of experience working with big tools such as Jira and Rally, and we find them constraining. They force you to work like _they_ think you should work. But the way you work changes over time - that's what "Agile" means.
+We have plenty of experience with Big Tools such as Jira and Rally. We find them clunky and constraining. They force you to work like _they_ think you should work. But the way you work changes over time - that's what "Agile" means.
 
-Big tools add friction. If you want a custom field in User Stories, you need to fight the tool. If you want to estimate in T-shirt sizes instead of "man/days", you need to fight the tool. If you want to assign stories to teams instead of individuals... Well, you got the idea. In the end, people often pretend that they're "sticking to the rules" and using the big tool, while they're actually doing most of their real backlog work with personal tools such as Excel.
+Big tools add friction. If you want a custom field in User Stories, you need to fight the tool. If you decide to estimate in T-shirt sizes instead of "man/days", you need to fight the tool. If you like to assign stories to teams instead of individuals... Well, you got the idea. In the end, people often pretend that they're "sticking to the rules" and using the Big Tool, while they're actually doing most of their real backlog work with personal tools such as Excel.
 
-Making software is hard enough as it is. If you need a big tool for specifics tasks such as bug tracking or controlling workflow, then use it - but we think that the core activity of grooming the backlog should be as straightforward as possible. A text editor should be all you need, and it should be trivial to export the data from the editor to a spreadsheet for graphs, calculations and the like.
+Making software is hard enough as it is. If you need a Big Tool for specifics tasks such as bug tracking or controlling workflow, then use it - but we think that the core backlog grooming should be as straightforward as possible. A text editor should be all you need, and it should be trivial to export the data from the editor to a spreadsheet for graphs, calculations and the like.
 
 
 **Q: Why not just keep the backlog in Excel, then?**
 
-Because we want a format that is simple, application-independent, and works well with modern versioning tools such as Git. Spreadsheets are good, but spreadsheet files are a pain, especially if you're working together with other people. In practice, once the backlog is in Excel, nobody wants to touch it except for the "backlog person". We're tired of meetings where one person updates the backlog on a beamer and everybody else snoozes. We believe in a more collaborative approach. Excel should be an easy-to-reach support tool, not the main backlog format. The main format should be something that you can version in Git.
-
-
-**Q: What if I my backlog is so large that a text file becomes impossible to maintain?**
-
-Then use a big tool.
-
-However, in our experience, large backlogs are dangerous. Most big tools we've seen are loaded with hundreds of half-forgotten user stories (or bugs or tasks) that tend to sit there for years. People just ignore them and filter them out. We call that stuff _backlog debt_. Every now and then, somebody pays back the debt by walking through the old stories and deleting most of them. You might argue that the tool isn't making it any easier to maintain a large backlog - it's just making it easy to ignore most of it.
-
-Rather than have a huge backlog and ignore most of it, we advocate discipline: keep your backlog clean and lean every day. For us, _backlog.txt_ is a big help in keeping our backlog constantly groomed, because it prevents us from ignoring cruft. Constraints are liberating.
+Because we want a format that is simple, application-independent, and works well with modern versioning tools such as Git. Spreadsheets are good, but spreadsheet files are a pain, especially if you're working together with other people. In practice, once the backlog is in Excel, nobody ever looks at it except for the "backlog person". We're tired of meetings where one person updates the backlog on a beamer and everybody else snoozes. We believe in a more collaborative approach. Excel should be an easy-to-reach support tool, not the main backlog format. The main format should be something that you can version in Git, right in the root of your project.
 
 
 **Q: But _backlog.txt_ is just a format. It's not actually _doing_ anything with the data!**
 
-No tool can anticipate what you need to do with your backlog. Tools that guess, tend to guess wrong - and once you learn what you actually need, the tool gets in your way. Our philosophy is: use a format so simple that it works with generic tools to do what you need... once you've learned *what* you need. The _backlog.txt_ format and toolset make it easy to write scripts that take your data and do whatever you need with them.
+No tool can anticipate what you'll need to do with your data. Tools that guess, tend to guess wrong - and once you learn what you actually need, the tool gets in your way. Our philosophy is: use a simple format and generic tools to do what you need... once you've learned *what* you need. The _backlog.txt_ format and toolset make it easy to write scripts that take your data and do whatever you need with them.
 
 In other words: [YAGNI](http://c2.com/cgi/wiki?YouArentGonnaNeedIt).
 
 
-**Q: Well, _backlog.txt_ is not as flexible as you say. What if I don't have Features in my backlog?**
+**Q: Come on. How can I do things like enforcing a workflow and organizing specs in a text file?**
+
+
+A backlog is not a CMS or a workflow engine. It's for deciding what to do, not for describing how to do it. Once you have a well-groomed backlog, you can use any other tool to take care of the other tasks. For us, flexibility trumps "integration".
+
+
+**Q: What if I my backlog is so large that a text file becomes impossible to maintain?**
+
+We use simple tools like _backlog.txt_ and post-it notes in projects ranging from a single person to hundreds of developers, with great success. However, your project might be larger or more complicated than that. In this case, you should use bigger tools.
+
+However, in our experience, large backlogs are dangerous. Most Big Tools we've seen in the wild are burdened with hundreds of half-forgotten user stories (or bugs or tasks) that tend to sit there for years. People just ignore them and filter them out. We call that stuff _backlog debt_. Every now and then, somebody pays back the debt by walking through the old stories and deleting most of them. You might argue that the tool isn't making it any easier to maintain a large backlog - it's just making it easy to ignore most of it.
+
+Rather than have a huge backlog and ignore most of it, we advocate discipline: keep your backlog clean and lean on a regular basis. A tool _backlog.txt_ prevents us from ignoring cruft. Constraints are liberating.
+
+
+**Q: Well, _backlog.txt_ is not as flexible as you say. What if I don't use Features in my backlog?**
 
 If _backlog.txt_ had no constraints at all, then it would be just as useful as a plain text file. So it does make four assumptions:
 
@@ -54,16 +61,16 @@ For us, the previous four constraints are a sweet spot between "big up-front str
 Use properties.
 
 
-**Q: What if I embed a lot of PDFs and other documents in my Stories?**
+**Q: What if I embed PDFs, conversations and other documents in my Stories?**
 
-Put them somewhere else and use Markdown links. A backlog is not a CMS. It's for deciding what to do, not for describing how to do it.
+Put them somewhere else and use Markdown links.
 
 
 **Q: What if I need to sort my stories in a lot of different ways?**
 
 Open the backlog in Excel. It's a one-liner.
 
-However, _backlog.txt_ has a strong opinion on that: a good backlog is sorted by priority (at least near the top - the rest is progressively more random). If you find yourself doing a lot of prioritizing and filtering, then you might not be focusing on the most important stuff.
+However, _backlog.txt_ also has a strong opinion on that: a good backlog is sorted by priority (at least near the top - the rest is progressively more random). If you find yourself doing a lot of prioritizing and filtering, then you might not be focusing on the most important stuff.
 
 
 **Q: What happens to completed User Stories?**
