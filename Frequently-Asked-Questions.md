@@ -1,5 +1,6 @@
 #_backlog.txt_ FAQ
 
+Warning: strong opinions ahead. This FAQ has the flavour of a Backlog Manifesto. If you vehemently disagree, then we'd like to hear your experience. Our opinions welcome challenging.
 
 **Q: What's a backlog?**
 
