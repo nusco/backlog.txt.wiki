@@ -22,27 +22,7 @@ You can put *comments* (that is, free text) anywhere, including under Features a
 
 ##Format
 
-The backlog is human-readable, but the tools rely on a specific format to understand it. Here is the format:
-
-1. The backlog is in a text file called _backlog.txt_, or alternately _backlog.md_.
-2. The _backlog.txt_ format is a dialect of Markdown, so everything that works in Markdown works in a _backlog.txt_ file.
-3. The first line (minus any leading `#`) is the name of the project.
-4. Features start with one or more `#`.
-5. User Stories follow their Feature. They start with one to three `x`. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory".
-6. A User Story is followed by optional arbitrary properties. Properties start with `*`, and they are in the format `* name: value`.
-7. Everything else is a comment.
-
-##Playing Nice with Markdown
-
-A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown on GitHub), we suggest you follow these optional rules:
-
-* Finish User Stories with two spaces. This forces a carriage return.
-* Indent User Story comments with four spaces, and leave an empty line before and after them. This makes them stand out.
-* Leave an empty line before User Story properties. This makes them format as lists.
-
-The rules above make no difference for tools, but they help readability for humans.
-
-## Example
+The backlog is human-readable, but the tools rely on a specific format to understand it. Here is an example:
 
 Here is a valid _backlog.txt_:
 
@@ -72,4 +52,26 @@ Here is a valid _backlog.txt_:
     xxx A crucial User Story
     xx  Well, you probably got the idea by now
 
-As another, live example, [here](https://github.com/nusco/backlog.txt/blob/master/backlog.md) is the backlog of the _backlog.txt_ project.
+Here are the formatting rules:
+
+1. The backlog is in a text file called _backlog.txt_, or alternately _backlog.md_.
+2. The _backlog.txt_ format is a dialect of Markdown, so everything that works in Markdown works in a _backlog.txt_ file.
+3. The first line (minus any leading `#`) is the name of the project.
+4. Features start with one or more `#`.
+5. User Stories follow their Feature. They start with one to three `x`. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory".
+6. A User Story is followed by optional arbitrary properties. Properties start with `*`, and they are in the format `* name: value`.
+7. Everything else is a comment.
+
+##Playing Nice with Markdown
+
+A _backlog.txt_ is a Markdown file. To make it look good when you visualize it in a Markdown viewer (like the markdown on GitHub), we suggest you follow these optional rules:
+
+* Finish User Stories with two spaces. This forces a carriage return.
+* Indent User Story comments with four spaces, and leave an empty line before and after them. This makes them stand out.
+* Leave an empty line before User Story properties. This makes them format as lists.
+
+The rules above make no difference for tools, but they help readability for humans.
+
+## Example
+
+As a concrete example, look at an early version of our own backlog for this project, [formatted in Markdown](https://github.com/nusco/backlog.txt/blob/104b8b03a56dc593b953ba15285c817798f8eac8/backlog.md) or as the original [raw text](https://raw.githubusercontent.com/nusco/backlog.txt/104b8b03a56dc593b953ba15285c817798f8eac8/backlog.md).
