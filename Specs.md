@@ -1,10 +1,14 @@
 #_backlog.txt_ Specs
 
+The _backlog.txt_ format is designed to be easy for humans and tools alike.
+
+##General Structure
+
 The [Backlog](https://www.mountaingoatsoftware.com/agile/scrum/product-backlog) is divided into *Features*. Each Feature is composed of [*User Stories*]((https://www.mountaingoatsoftware.com/agile/user-stories).
 
-A Feature is a container of stories. You can see a Feature in different ways, depending on the way you organize your backlog. For us, Features are real features that we ship to the user. For you, it might be an ["epic"](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes), a "theme", a release version, or whatever you use conceptually to aggregate User Stories.
+A Feature is a container of stories. You can see Features in different ways, depending on the way you organize your backlog. For us, Features are real features that we ship to the user. For you, it might be an ["epic"](http://www.mountaingoatsoftware.com/blog/stories-epics-and-themes), a "theme", a release version, or whatever you use conceptually to aggregate User Stories.
 
-A User Story is just a line of text. It can be one of three different categories:
+A User Story can be one of three different categories:
 
 * _Red_ Stories are *Mandatory*. You cannot deliver a Feature if we don't complete all its mandatory Stories.
 * _Yellow_ Stories are *Linear*. The more of these you implement, the more value the Feature has.
@@ -14,15 +18,15 @@ Features are prioritized. (At least, the ones near the top of the backlog are).
 
 ##Format
 
-The backlog is human-readable, but the tools rely on a specific format to understand the backlog. Here is the format:
+The backlog is human-readable, but the tools rely on a specific format to understand it. Here is the format:
 
-* The backlog is in a text file called _backlog.txt_, or alternately _backlog.md_.
-* The _backlog.txt_ format is a dialect of Markdown, so everything that works in Markdown works in a _backlog.txt_ file.
-* The first line (minus any leading `#` characters) is the name of the project.
-* Features start with one or more `#` characters.
-* User Stories follow their feature, and they start with one to three `x` characters. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory".
-* A User Story is followed by optional indented properties, in the format `name: value`.
-* Everything else is a comment.
+1. The backlog is in a text file called _backlog.txt_, or alternately _backlog.md_.
+2. The _backlog.txt_ format is a dialect of Markdown, so everything that works in Markdown works in a _backlog.txt_ file.
+3. The first line (minus any leading `#` characters) is the name of the project.
+4. Features start with one or more `#` characters.
+5. User Stories follow their Feature. They start with one to three `x` characters. `x` means "Blue/Exciter", `xx` means "Yellow/Linear" and `xxx` means "Red/Mandatory".
+6. A User Story is followed by optional indented arbitrary properties, in the format `name: value`.
+7. Everything else is a comment.
 
 ## Example
 
@@ -39,7 +43,7 @@ Here is a valid _backlog.txt_:
             risk: high
     xx  This is a Linear User Story
             estimate: 10
-            some other property: true
+            some other property that is useful for you: true
     xxx Another Mandatory Story
     x   Another Linear Story
 
